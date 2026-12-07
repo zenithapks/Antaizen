@@ -25,12 +25,17 @@ jobs:
           java-version: "21"
 
       - name: Download Apktool
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          APKTOOL_URL=$(curl -s https://api.github.com/repos/iBotPeaches/Apktool/releases/latest \
+          APKTOOL_URL=$(curl -sfL -H "Authorization: Bearer $GH_TOKEN" https://api.github.com/repos/iBotPeaches/Apktool/releases/latest \
             | jq -r '.assets[] | select(.name | endswith(".jar")) | .browser_download_url' \
-            | head -n 1)
+            | head -n 1 || true)
+          if [ -z "$APKTOOL_URL" ] || [ "$APKTOOL_URL" = "null" ]; then
+            APKTOOL_URL="https://github.com/iBotPeaches/Apktool/releases/download/v2.11.1/apktool_2.11.1.jar"
+          fi
           echo "Downloading $APKTOOL_URL"
-          curl -L -o apktool.jar "$APKTOOL_URL"
+          curl -fL -o apktool.jar "$APKTOOL_URL"
 
       - name: Build APK with Apktool
         run: |
