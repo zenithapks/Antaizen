@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/colorPrimaryDark" android:padding="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:layout_marginBottom="16.0dp" android:text="We will send the password to your email account." />
+    <EditText android:id="@id/remember_email" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:hint="Email of your account" android:maxLines="1" android:lines="1" android:maxLength="100" android:inputType="textEmailAddress" />
+    <LinearLayout style="@style/match_wrap">
+        <Button android:id="@id/remember_bt_cancel" android:layout_marginRight="2.0dp" android:text="Cancel" android:layout_weight="1.0" android:layout_marginEnd="2.0dp" style="@style/bt_rounded" />
+        <Button android:id="@id/remember_btsend" android:text="Send" android:layout_weight="1.0" style="@style/bt_rounded" />
+    </LinearLayout>
+</LinearLayout>

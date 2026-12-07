@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView style="@style/window"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:paddingTop="64.0dp" style="@style/match_wrap">
+        <ImageView android:layout_width="128.0dp" android:layout_height="128.0dp" android:layout_marginBottom="32.0dp" android:src="@drawable/ic_hentaiser_512" android:scaleType="centerInside" android:contentDescription="Antaizen Logo" />
+        <TextView android:textSize="20.0sp" android:textStyle="bold" android:layout_marginBottom="16.0dp" android:text="Antaizen" style="@style/wrap" />
+        <TextView android:textSize="16.0sp" android:id="@id/about_app_version" android:layout_marginBottom="8.0dp" style="@style/wrap" />
+        <TextView android:textSize="16.0sp" android:id="@id/about_latest_app_version" android:layout_marginBottom="16.0dp" style="@style/wrap" />
+        <TextView android:textSize="16.0sp" android:id="@id/about_indexed_books" android:layout_marginBottom="8.0dp" style="@style/wrap" />
+        <TextView android:textSize="16.0sp" android:id="@id/about_indexed_animes" android:layout_marginBottom="8.0dp" style="@style/wrap" />
+        <TextView android:textSize="16.0sp" android:id="@id/about_registered_users" android:layout_marginBottom="16.0dp" style="@style/wrap" />
+    </LinearLayout>
+</ScrollView>

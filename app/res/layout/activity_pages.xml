@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="#000" style="@style/window"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/ad_place" style="@style/ad_place" />
+    <FrameLayout android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <com.hentaiser.app.PagesRecyclerView android:id="@id/pages_pager" style="@style/match" />
+        <TextView android:id="@id/pages_page_indicator" style="@style/tv_index" />
+        <include layout="@layout/inc_pic_menu" />
+        <LinearLayout android:layout_gravity="end|bottom" android:padding="4.0dp" style="@style/wrap">
+            <ImageButton android:id="@id/pages_bt_back" android:src="@drawable/ic_back_24" style="@style/bt_circle" />
+            <ImageButton android:id="@id/pages_bt_menu" android:src="@drawable/ic_menu_vertical_24" style="@style/bt_circle" />
+            <ImageButton android:id="@id/pages_bt_autoslide" android:src="@drawable/ic_play_24" style="@style/bt_circle" />
+        </LinearLayout>
+        <ProgressBar android:id="@id/progress" style="@style/progress" />
+    </FrameLayout>
+</LinearLayout>

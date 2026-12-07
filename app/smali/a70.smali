@@ -1,0 +1,113 @@
+.class public final La70;
+.super Lof1;
+.source "r8-map-id-6ad7a017c5be279de7ef5051757015e7b9ef5bfceb839c9242bf6b6b915f643e"
+
+
+# instance fields
+.field public final synthetic a:Ljava/lang/Object;
+
+.field public final synthetic b:Ljava/util/ArrayList;
+
+.field public final synthetic c:Ljava/lang/Object;
+
+.field public final synthetic d:Ljava/util/ArrayList;
+
+.field public final synthetic e:Lc70;
+
+
+# direct methods
+.method public constructor <init>(Lc70;Ljava/lang/Object;Ljava/util/ArrayList;Ljava/lang/Object;Ljava/util/ArrayList;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, La70;->e:Lc70;
+
+    .line 5
+    .line 6
+    iput-object p2, p0, La70;->a:Ljava/lang/Object;
+
+    .line 7
+    .line 8
+    iput-object p3, p0, La70;->b:Ljava/util/ArrayList;
+
+    .line 9
+    .line 10
+    iput-object p4, p0, La70;->c:Ljava/lang/Object;
+
+    .line 11
+    .line 12
+    iput-object p5, p0, La70;->d:Ljava/util/ArrayList;
+
+    .line 13
+    .line 14
+    return-void
+.end method
+
+
+# virtual methods
+.method public final b(Lnf1;)V
+    .locals 3
+
+    .line 1
+    const/4 p1, 0x0
+
+    .line 2
+    iget-object v0, p0, La70;->e:Lc70;
+
+    .line 3
+    .line 4
+    iget-object v1, p0, La70;->a:Ljava/lang/Object;
+
+    .line 5
+    .line 6
+    if-eqz v1, :cond_0
+
+    .line 7
+    .line 8
+    iget-object v2, p0, La70;->b:Ljava/util/ArrayList;
+
+    .line 9
+    .line 10
+    invoke-virtual {v0, v1, v2, p1}, Lc70;->s(Ljava/lang/Object;Ljava/util/ArrayList;Ljava/util/ArrayList;)V
+
+    .line 11
+    .line 12
+    .line 13
+    :cond_0
+    iget-object v1, p0, La70;->c:Ljava/lang/Object;
+
+    .line 14
+    .line 15
+    if-eqz v1, :cond_1
+
+    .line 16
+    .line 17
+    iget-object v2, p0, La70;->d:Ljava/util/ArrayList;
+
+    .line 18
+    .line 19
+    invoke-virtual {v0, v1, v2, p1}, Lc70;->s(Ljava/lang/Object;Ljava/util/ArrayList;Ljava/util/ArrayList;)V
+
+    .line 20
+    .line 21
+    .line 22
+    :cond_1
+    return-void
+.end method
+
+.method public final e(Lnf1;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p1, p0}, Lnf1;->y(Lmf1;)Lnf1;
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method

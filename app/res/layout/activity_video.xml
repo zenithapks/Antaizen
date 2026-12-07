@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/activity_video" android:background="@color/colorSecondaryDark" android:keepScreenOn="true" style="@style/match"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.LinearLayoutCompat android:orientation="vertical" style="@style/match">
+        <LinearLayout android:orientation="vertical" android:id="@id/activity_video_layout" android:layout_weight="1.0" style="@style/match">
+            <FrameLayout android:id="@id/player_holder" android:background="#000" android:layout_width="match_parent" android:layout_height="220.0dp" android:layout_weight="0.0">
+                <androidx.media3.ui.PlayerView android:id="@id/player_view" android:layout_width="match_parent" android:layout_height="match_parent" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/player_buffering" android:background="#6000" android:padding="4.0dp" style="@style/wrap">
+                    <ProgressBar android:layout_width="20.0dp" android:layout_height="20.0dp" android:indeterminateOnly="true" />
+                    <TextView android:textSize="10.0sp" android:textColor="#afff" android:text="Loading..." style="@style/wrap" />
+                </LinearLayout>
+            </FrameLayout>
+            <androidx.core.widget.NestedScrollView android:id="@id/activity_video_info" android:layout_weight="1.0" android:paddingStart="8.0dp" android:paddingEnd="8.0dp" style="@style/match">
+                <LinearLayout android:orientation="vertical" android:paddingBottom="8.0dp" style="@style/match_wrap">
+                    <FrameLayout android:id="@id/ad_place" style="@style/ad_place" />
+                    <LinearLayout style="@style/zone">
+                        <TextView android:id="@id/video_title" style="@style/video_title" />
+                    </LinearLayout>
+                    <androidx.appcompat.widget.LinearLayoutCompat android:gravity="center_vertical" android:orientation="horizontal" android:layout_marginBottom="8.0dp" android:baselineAligned="false" style="@style/match_wrap">
+                        <TextView android:id="@id/video_rating_label" android:layout_marginEnd="4.0dp" app:drawableTopCompat="@drawable/ic_star_24" style="@style/text_details" />
+                        <TextView android:id="@id/video_likes" android:layout_marginStart="4.0dp" android:layout_marginEnd="4.0dp" app:drawableTopCompat="@drawable/ic_heart_24" style="@style/text_details" />
+                        <TextView android:id="@id/video_views" android:layout_marginStart="4.0dp" android:layout_marginEnd="4.0dp" app:drawableTopCompat="@drawable/ic_eye_24" style="@style/text_details" />
+                        <TextView android:ellipsize="marquee" android:id="@id/video_dt" android:singleLine="true" android:layout_marginStart="4.0dp" app:drawableTopCompat="@drawable/ic_time_24" style="@style/text_details" />
+                    </androidx.appcompat.widget.LinearLayoutCompat>
+                    <androidx.appcompat.widget.LinearLayoutCompat style="@style/zone">
+                        <LinearLayout android:orientation="horizontal" style="@style/match_wrap">
+                            <TextView android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Tags" android:layout_weight="1.0" app:drawableLeftCompat="@drawable/ic_tags_24" style="@style/header_zone" />
+                            <Button android:id="@id/video_bt_manage_tags" android:layout_width="wrap_content" android:text="Edit" style="@style/bt" />
+                        </LinearLayout>
+                        <com.ninecols.tools.FlowLayout android:id="@id/video_tags" style="@style/match_wrap" />
+                    </androidx.appcompat.widget.LinearLayoutCompat>
+                    <androidx.appcompat.widget.LinearLayoutCompat style="@style/zone">
+                        <TextView android:text="Latest comments" app:drawableLeftCompat="@drawable/ic_messages_24" style="@style/header_zone" />
+                        <FrameLayout style="@style/match_wrap">
+                            <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_messages" android:scrollbars="vertical" style="@style/match_wrap" />
+                            <TextView android:gravity="center" android:id="@id/msg_no_entries" android:padding="16.0dp" android:visibility="gone" android:text="No comments" style="@style/match" />
+                        </FrameLayout>
+                    </androidx.appcompat.widget.LinearLayoutCompat>
+                    <androidx.appcompat.widget.LinearLayoutCompat style="@style/zone">
+                        <TextView android:text="Similar Videos" app:drawableLeftCompat="@drawable/ic_target_24" style="@style/header_zone" />
+                        <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_videos_similars" android:scrollbars="vertical" style="@style/match_wrap" />
+                    </androidx.appcompat.widget.LinearLayoutCompat>
+                    <Button android:id="@id/video_bt_flag" android:text="Report this video" style="@style/bt_flag" />
+                </LinearLayout>
+            </androidx.core.widget.NestedScrollView>
+        </LinearLayout>
+        <com.google.android.flexbox.FlexboxLayout android:id="@id/activity_video_toolbar" android:layout_weight="0.0" app:alignItems="center" app:flexDirection="row" app:justifyContent="space_around" style="@style/toolbar">
+            <ImageButton android:id="@id/video_bt_back" android:src="@drawable/ic_back_24" android:layout_marginStart="0.0dp" style="@style/bt_toolbar" />
+            <ImageButton android:id="@id/video_bt_message" android:src="@drawable/ic_messages_24" style="@style/bt_toolbar" />
+            <ImageButton android:id="@id/video_bt_like" android:src="@drawable/ic_heart_24" style="@style/bt_toolbar" />
+            <ImageButton android:id="@id/video_bt_favorite" android:src="@drawable/ic_bookmark_add_24" style="@style/bt_toolbar" />
+            <ImageButton android:id="@id/video_bt_rate" android:src="@drawable/ic_star_24" style="@style/bt_toolbar" />
+        </com.google.android.flexbox.FlexboxLayout>
+    </androidx.appcompat.widget.LinearLayoutCompat>
+    <ProgressBar android:id="@id/progress" style="@style/progress" />
+</FrameLayout>

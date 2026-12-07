@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/colorPrimaryDark" android:padding="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:minWidth="320.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <EditText android:gravity="top" android:id="@id/post_msg_content" android:paddingLeft="@dimen/activity_horizontal_margin" android:paddingTop="@dimen/activity_vertical_margin" android:paddingRight="@dimen/activity_horizontal_margin" android:paddingBottom="@dimen/activity_vertical_margin" android:layout_width="match_parent" android:layout_height="200.0dp" android:hint="Your message" android:inputType="textWebEditText|textMultiLine" />
+        <ProgressBar android:id="@id/progress" android:visibility="gone" style="@style/progress" />
+    </FrameLayout>
+    <ImageButton android:id="@id/post_msg_bt" android:src="@drawable/ic_send_24" style="@style/bt_rounded" />
+</LinearLayout>

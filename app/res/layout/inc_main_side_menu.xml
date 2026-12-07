@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:layout_gravity="start|top" android:background="@color/colorPrimaryDark" android:layout_width="260.0dp" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" style="@style/match_wrap">
+        <LinearLayout android:orientation="vertical" android:paddingTop="24.0dp" android:paddingBottom="24.0dp" style="@style/match_wrap">
+            <com.google.android.material.imageview.ShapeableImageView android:layout_gravity="center_horizontal" android:id="@id/drawer_avatar" android:padding="2.0dp" android:layout_width="86.0dp" android:layout_height="86.0dp" android:scaleType="centerCrop" android:contentDescription="Avatar" app:shapeAppearance="@style/image_circle" app:srcCompat="@drawable/ic_hentaiser_512" app:strokeColor="@android:color/white" app:strokeWidth="2.0dp" />
+            <TextView android:textSize="18.0sp" android:gravity="center_horizontal" android:id="@id/drawer_nick" android:text="Anonim" style="@style/match_wrap" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:layout_margin="8.0dp" style="@style/zone">
+            <Button android:id="@id/drawer_bt_signup" android:text="Sign Up" android:drawableLeft="@drawable/ic_user_add_24" style="@style/bt_side_menu" />
+            <Button android:id="@id/drawer_bt_login" android:text="Login" android:drawableLeft="@drawable/ic_user_24" style="@style/bt_side_menu" />
+            <Button android:id="@id/drawer_bt_profile" android:text="Profile" android:drawableLeft="@drawable/ic_user_24" style="@style/bt_side_menu" />
+            <Button android:id="@id/drawer_bt_preferences" android:text="Preferences" android:drawableLeft="@drawable/ic_preferences_24" style="@style/bt_side_menu" />
+            <Button android:id="@id/drawer_bt_remove_ads" android:visibility="gone" android:text="Remove Ads" android:drawableLeft="@drawable/ic_prohibit_24" style="@style/bt_side_menu" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:layout_margin="8.0dp" style="@style/zone">
+            <Button android:id="@id/drawer_bt_favorites" android:text="Favorites" android:drawableLeft="@drawable/ic_bookmarks_24" style="@style/bt_side_menu" />
+            <Button android:id="@id/drawer_bt_likes" android:text="Likes" android:drawableLeft="@drawable/ic_likes_24" style="@style/bt_side_menu" />
+            <Button android:id="@id/drawer_bt_tags" android:text="Browse by tags" android:drawableLeft="@drawable/ic_tags_24" style="@style/bt_side_menu" />
+            <Button android:id="@id/drawer_bt_search" android:text="Search" android:drawableLeft="@drawable/ic_search_24" style="@style/bt_side_menu" />
+            <Button android:id="@id/drawer_bt_surprise" android:text="Surprise me" android:drawableLeft="@drawable/ic_random_24" style="@style/bt_side_menu" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:visibility="gone" android:layout_margin="8.0dp" style="@style/zone">
+            <Button android:id="@id/drawer_bt_support" android:text="Contact" android:drawableLeft="@drawable/ic_envelope_24" style="@style/bt_side_menu" />
+            <Button android:id="@id/drawer_bt_website" android:text="Website" android:drawableLeft="@drawable/ic_home_24" style="@style/bt_side_menu" />
+            <Button android:id="@id/drawer_bt_about" android:text="About" android:drawableLeft="@drawable/ic_question_24" style="@style/bt_side_menu" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

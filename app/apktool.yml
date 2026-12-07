@@ -1,0 +1,19 @@
+version: 3.0.3-dirty
+apkFileName: Hentaiser-26.2.2.apk
+usesFramework:
+  ids:
+  - 1
+sdkInfo:
+  minSdkVersion: 21
+  targetSdkVersion: 34
+versionInfo:
+  versionCode: 20260202
+  versionName: 26.2.2
+resourcesInfo:
+  packageId: 127
+doNotCompress:
+- arsc
+- png
+- webp
+- assets/dexopt/baseline.prof
+- assets/dexopt/baseline.profm

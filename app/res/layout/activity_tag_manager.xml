@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout style="@style/window"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" style="@style/match">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="?colorPrimary" android:layout_width="match_parent" android:layout_height="?actionBarSize" android:paddingStart="8.0dp" android:paddingEnd="8.0dp">
+            <ImageButton android:id="@id/tag_manager_bt_back" android:layout_width="@dimen/bt_min_width" android:layout_height="match_parent" android:src="@drawable/ic_back_24" style="@style/bt" />
+            <TextView android:textSize="18.0sp" android:textColor="@color/text" android:ellipsize="end" android:id="@id/tag_manager_title" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Manage tags" android:maxLines="1" android:layout_weight="1.0" />
+            <Button android:id="@id/tag_manager_bt_save" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="Save" style="@style/bt" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:padding="12.0dp" style="@style/match">
+            <TextView android:layout_marginBottom="8.0dp" android:text="Add one or more tags, or edit the selected tag" style="@style/label" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_marginBottom="8.0dp" style="@style/match_wrap">
+                <AutoCompleteTextView android:textColor="@color/text" android:textColorHint="@color/textDimm" android:id="@id/tag_manager_input" android:background="@drawable/bg_zone" android:padding="12.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:minHeight="48.0dp" android:hint="Tag, tag, tag, ..." android:layout_weight="1.0" android:inputType="textMultiLine" android:imeOptions="actionDone" />
+                <Button android:id="@id/tag_manager_bt_action" android:layout_width="wrap_content" android:text="Add" android:layout_marginStart="8.0dp" style="@style/bt" />
+            </LinearLayout>
+            <TextView android:textSize="12.0sp" android:textColor="@color/textDimm" android:id="@id/tag_manager_hint" android:layout_marginBottom="8.0dp" android:text="Write one or more tags separated with commas." style="@style/label" />
+            <Button android:enabled="false" android:layout_gravity="end" android:id="@id/tag_manager_bt_delete" android:layout_width="wrap_content" android:layout_marginBottom="8.0dp" android:text="Delete selected" style="@style/bt" />
+            <FrameLayout android:background="@drawable/bg_zone" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/tag_manager_list" android:padding="8.0dp" android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="match_parent" />
+                <TextView android:textColor="@color/textDimm" android:gravity="center" android:id="@id/tag_manager_empty" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:text="No tags yet" />
+            </FrameLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <ProgressBar android:id="@id/progress" android:visibility="gone" style="@style/progress" />
+</FrameLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <group android:id="@id/menu_sort" android:checkableBehavior="single">
+        <item android:id="@id/menu_sort_title_az" android:checked="true" android:title="Title A-Z ↓" app:showAsAction="withText" />
+        <item android:id="@id/menu_sort_title_za" android:title="Title Z-A ↑" app:showAsAction="withText" />
+        <item android:id="@id/menu_sort_dt_asc" android:title="Date ↓" app:showAsAction="withText" />
+        <item android:id="@id/menu_sort_dt_desc" android:title="Date ↑" app:showAsAction="withText" />
+        <item android:id="@id/menu_sort_rate_asc" android:title="Rate ↓" app:showAsAction="withText" />
+        <item android:id="@id/menu_sort_rate_desc" android:title="Rate ↑" app:showAsAction="withText" />
+    </group>
+</menu>

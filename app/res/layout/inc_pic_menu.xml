@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/pages_menu_view_wrapper" android:background="#a000" android:visibility="gone" style="@style/match"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="right" android:layout_gravity="end|bottom" android:orientation="vertical" android:paddingLeft="16.0dp" android:paddingTop="16.0dp" android:paddingRight="16.0dp" android:paddingBottom="100.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <Button android:id="@id/pages_menu_bt_save_image" android:background="@drawable/bt" android:padding="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" android:text="Save Image" android:drawableRight="@drawable/ic_download_24" android:drawablePadding="8.0dp" />
+        <Button android:id="@id/pages_menu_bt_copy_clipboard" android:background="@drawable/bt" android:padding="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" android:text="Copy link to clipboard" android:drawableRight="@drawable/ic_share_24" android:drawablePadding="8.0dp" />
+        <Button android:id="@id/pages_menu_bt_share" android:background="@drawable/bt" android:padding="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Share" android:drawableRight="@drawable/ic_share_24" android:drawablePadding="8.0dp" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="@dimen/bt_min_height">
+            <SeekBar android:id="@id/pages_menu_seek_speed" android:layout_width="0.0dp" android:layout_height="wrap_content" android:max="10" android:layout_weight="1.0" />
+            <TextView android:id="@id/pages_menu_tx_speed" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="5" android:layout_weight="0.0" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="s Auto Page Speed" android:layout_weight="0.0" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="@dimen/bt_min_height">
+            <TextView android:id="@id/pages_menu_tx_jump" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="100" android:layout_weight="0.0" />
+            <SeekBar android:id="@id/pages_menu_seek_jump" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" />
+            <ImageButton android:id="@id/pages_menu_bt_jump" android:layout_width="wrap_content" android:src="@drawable/ic_fast_forward_24" style="@style/bt" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView style="@style/match"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:padding="16.0dp" style="@style/match_wrap">
+        <LinearLayout android:orientation="horizontal" android:layout_marginBottom="8.0dp" style="@style/match_wrap">
+            <ImageView android:layout_gravity="center_horizontal" android:layout_width="100.0dp" android:layout_height="100.0dp" android:src="@drawable/ic_hentaiser_512" />
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_weight="1.0" android:layout_marginStart="16.0dp">
+                <TextView android:textSize="20.0sp" android:textStyle="bold" android:text="Antaizen" style="@style/match_wrap" />
+                <TextView android:id="@id/signup_tx_registered_users" android:text="Users: Loading...." style="@style/match_wrap" />
+                <TextView android:id="@id/signup_tx_indexed_books" android:text="Books: Loading..." style="@style/match_wrap" />
+                <TextView android:id="@id/signup_tx_indexed_animes" android:text="Animes: Loading..." style="@style/match_wrap" />
+            </LinearLayout>
+        </LinearLayout>
+        <com.google.android.material.textfield.TextInputLayout android:id="@id/signup_ti_nick" style="@style/match_wrap">
+            <com.google.android.material.textfield.TextInputEditText android:hint="Nick" android:inputType="text" style="@style/match_wrap" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout android:id="@id/signup_ti_email" style="@style/match_wrap">
+            <com.google.android.material.textfield.TextInputEditText android:hint="Email" android:inputType="textEmailAddress" style="@style/match_wrap" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout android:id="@id/signup_ti_pass_1" style="@style/match_wrap">
+            <com.google.android.material.textfield.TextInputEditText android:hint="At least 8 characters" android:inputType="textPassword" style="@style/match_wrap" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout android:id="@id/signup_ti_pass_2" style="@style/match_wrap">
+            <com.google.android.material.textfield.TextInputEditText android:hint="Repeat the password" android:inputType="textPassword" style="@style/match_wrap" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <CheckBox android:gravity="center" android:layout_gravity="left" android:id="@id/signup_ch_autologin" android:layout_marginTop="8.0dp" android:layout_marginBottom="8.0dp" android:checked="true" android:minHeight="48.0dp" android:text="Remember me" style="@style/wrap" />
+        <CheckBox android:gravity="center" android:layout_gravity="center" android:id="@id/signup_ch_18years" android:layout_marginTop="8.0dp" android:layout_marginBottom="8.0dp" android:minHeight="48.0dp" android:text="I'm +18 years old" style="@style/wrap" />
+        <TextView android:textSize="12.0sp" android:gravity="center_horizontal" android:id="@id/signup_lb_tos" android:text="TOS" style="@style/match_wrap" />
+        <Button android:id="@id/bt_signup" android:layout_marginTop="24.0dp" android:text="Sign Up" style="@style/bt_rounded" />
+    </LinearLayout>
+</ScrollView>

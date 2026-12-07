@@ -1,0 +1,70 @@
+name: Build Antaizen APK
+
+on:
+  push:
+    branches:
+      - main
+      - master
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-apk:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - name: Download Apktool
+        run: |
+          APKTOOL_URL=$(curl -s https://api.github.com/repos/iBotPeaches/Apktool/releases/latest \
+            | jq -r '.assets[] | select(.name | endswith(".jar")) | .browser_download_url' \
+            | head -n 1)
+          echo "Downloading $APKTOOL_URL"
+          curl -L -o apktool.jar "$APKTOOL_URL"
+
+      - name: Build APK with Apktool
+        run: |
+          java -jar apktool.jar b app -o Antaizen-unsigned.apk
+
+      - name: Zipalign and Sign APK
+        run: |
+          BUILD_TOOLS=$(find "$ANDROID_HOME/build-tools" -maxdepth 1 -mindepth 1 | sort -V | tail -n 1)
+          echo "Using build-tools: $BUILD_TOOLS"
+          "$BUILD_TOOLS/zipalign" -p -f -v 4 Antaizen-unsigned.apk Antaizen-aligned.apk
+
+          keytool -genkeypair -v \
+            -keystore antaizen.jks \
+            -storepass antaizen123 \
+            -keypass antaizen123 \
+            -alias antaizen \
+            -keyalg RSA \
+            -keysize 2048 \
+            -validity 10000 \
+            -dname "CN=Antaizen, O=Antaizen, C=US"
+
+          "$BUILD_TOOLS/apksigner" sign \
+            --ks antaizen.jks \
+            --ks-pass pass:antaizen123 \
+            --ks-key-alias antaizen \
+            --key-pass pass:antaizen123 \
+            --out Antaizen.apk \
+            Antaizen-aligned.apk
+
+          "$BUILD_TOOLS/apksigner" verify --verbose Antaizen.apk
+
+      - name: Upload Antaizen APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Antaizen-APK
+          path: Antaizen.apk
+          retention-days: 30

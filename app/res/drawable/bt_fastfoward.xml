@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple android:color="@color/highLight"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <vector android:height="640.0pt" android:width="288.0pt" android:viewportWidth="288.0" android:viewportHeight="640.0">
+            <path android:fillColor="#99000000" android:pathData="M288 640L79.45 640C26.43 559.7 -0.06 459.7 0 340C0.06 220.3 27.32 106.97 81.79 0L288 0L288 640Z" />
+        </vector>
+    </item>
+</ripple>

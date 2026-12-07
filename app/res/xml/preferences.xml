@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <CheckBoxPreference android:title="Pages in fullscreen" android:key="pagesInFullScreen" android:summary="Open books pages in fullscreen mode" android:defaultValue="false" />
+    <ListPreference android:entries="@array/scrollDirectionTitles" android:title="Scroll Direction" android:key="scrollDirection" android:summary="Set the scroll direction of the pager" android:entryValues="@array/scrollDirectionValues" />
+    <Preference android:title="Clear all resume points" android:key="clearBooksResumes" android:summary="Press to clear all the resume points of all the books" />
+    <Preference android:title="Clear local cache" android:key="clearCache" android:summary="Press to cleanup local cache for freed space" />
+    <Preference android:title="Reset Preferences" android:key="resetPreferences" android:summary="Reset all in-app Preferences" />
+</PreferenceScreen>

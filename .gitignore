@@ -1,0 +1,6 @@
+app/build/
+app/dist/
+*.apk
+*.idsig
+*.jks
+*.keystore

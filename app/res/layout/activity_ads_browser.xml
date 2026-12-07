@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.hentaiser.app.ads.AdsWebViewBase android:id="@id/ads_browser_webview" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/ads_browser_toolbar" android:paddingRight="4.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_alignParentBottom="true">
+        <TextView android:gravity="center_horizontal" android:id="@id/ads_browser_countdown" android:background="@drawable/round_corners" android:padding="8.0dp" android:layout_width="wrap_content" android:layout_height="40.0dp" android:text="" />
+        <ImageButton android:id="@id/ads_browser_bt_open" android:background="@drawable/round_corners" android:padding="8.0dp" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/ic_chrome" android:scaleType="fitCenter" android:adjustViewBounds="true" />
+        <ImageButton android:id="@id/ads_browser_bt_close" android:background="@drawable/round_corners" android:padding="8.0dp" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_marginLeft="2.0dp" android:src="@drawable/ic_close" android:scaleType="fitCenter" android:adjustViewBounds="true" />
+    </LinearLayout>
+</RelativeLayout>
