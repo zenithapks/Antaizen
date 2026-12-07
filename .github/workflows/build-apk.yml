@@ -42,18 +42,8 @@ jobs:
           echo "Using build-tools: $BUILD_TOOLS"
           "$BUILD_TOOLS/zipalign" -p -f -v 4 Antaizen-unsigned.apk Antaizen-aligned.apk
 
-          keytool -genkeypair -v \
-            -keystore antaizen.jks \
-            -storepass antaizen123 \
-            -keypass antaizen123 \
-            -alias antaizen \
-            -keyalg RSA \
-            -keysize 2048 \
-            -validity 10000 \
-            -dname "CN=Antaizen, O=Antaizen, C=US"
-
           "$BUILD_TOOLS/apksigner" sign \
-            --ks antaizen.jks \
+            --ks .github/signing/antaizen.jks \
             --ks-pass pass:antaizen123 \
             --ks-key-alias antaizen \
             --key-pass pass:antaizen123 \

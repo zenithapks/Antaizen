@@ -2403,6 +2403,8 @@
     .line 68
     iput-object v1, p0, Lcom/hentaiser/app/VideoActivity;->C:Landroid/widget/ImageButton;
 
+    invoke-static {p0}, Lcom/antaizen/app/PlayerControlsHelper;->attach(Lcom/hentaiser/app/VideoActivity;)V
+
     .line 69
     .line 70
     new-instance v2, Lyf;

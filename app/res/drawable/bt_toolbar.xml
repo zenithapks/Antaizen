@@ -4,15 +4,15 @@
     <item>
         <selector>
             <item android:state_selected="true">
-                <shape android:shape="rectangle">
-                    <solid android:color="@color/green" />
-                    <corners android:radius="8.0dp" />
+                <shape android:shape="oval">
+                    <solid android:color="#40ff3b5c" />
+                    <stroke android:width="1.0dp" android:color="#80ff3b5c" />
                 </shape>
             </item>
             <item>
-                <shape android:shape="rectangle">
-                    <solid android:color="@color/toolbarBg" />
-                    <corners android:radius="8.0dp" />
+                <shape android:shape="oval">
+                    <solid android:color="#24ffffff" />
+                    <stroke android:width="1.0dp" android:color="#36ffffff" />
                 </shape>
             </item>
         </selector>

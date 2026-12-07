@@ -5,9 +5,17 @@
     <style name="Animation.AppCompat.Dialog" parent="@style/Base.Animation.AppCompat.Dialog" />
     <style name="Animation.AppCompat.DropDownUp" parent="@style/Base.Animation.AppCompat.DropDownUp" />
     <style name="Animation.AppCompat.Tooltip" parent="@style/Base.Animation.AppCompat.Tooltip" />
+    <style name="AppWindowAnimation" parent="@android:style/Animation.Activity">
+        <item name="android:activityOpenEnterAnimation">@anim/ios_slide_in_right</item>
+        <item name="android:activityOpenExitAnimation">@anim/ios_slide_out_left</item>
+        <item name="android:activityCloseEnterAnimation">@anim/ios_slide_in_left</item>
+        <item name="android:activityCloseExitAnimation">@anim/ios_slide_out_right</item>
+    </style>
     <style name="AppTheme" parent="@style/Theme.AppCompat.NoActionBar">
         <item name="android:colorBackground">@color/colorSecondaryDark</item>
-        <item name="android:statusBarColor">@color/colorPrimary</item>
+        <item name="android:statusBarColor">@color/colorPrimaryDark</item>
+        <item name="android:navigationBarColor">@color/colorPrimaryDark</item>
+        <item name="android:windowAnimationStyle">@style/AppWindowAnimation</item>
         <item name="colorPrimary">@color/colorPrimary</item>
         <item name="colorPrimaryVariant">@color/colorPrimaryDark</item>
         <item name="colorSecondary">@color/colorSecondary</item>
@@ -1520,6 +1528,7 @@
         <item name="android:layout_marginBottom">8.0dp</item>
         <item name="android:scaleType">centerInside</item>
         <item name="android:adjustViewBounds">true</item>
+        <item name="android:stateListAnimator">@animator/ios_press_scale</item>
     </style>
     <style name="bt_flag">
         <item name="android:textSize">10.0sp</item>
@@ -1549,7 +1558,7 @@
         <item name="android:drawablePadding">8.0dp</item>
         <item name="android:textAllCaps">true</item>
         <item name="android:fontFamily">sans-serif-light</item>
-        <item name="android:stateListAnimator">@null</item>
+        <item name="android:stateListAnimator">@animator/ios_press_scale</item>
     </style>
     <style name="bt_page">
         <item name="android:textColor">#afff</item>
@@ -1561,6 +1570,7 @@
     </style>
     <style name="bt_rounded" parent="@style/bt">
         <item name="android:background">@drawable/bt_rounded</item>
+        <item name="android:stateListAnimator">@animator/ios_press_scale</item>
     </style>
     <style name="bt_side_menu">
         <item name="android:textSize">@dimen/txt_size_bt</item>
@@ -1579,7 +1589,7 @@
         <item name="android:drawablePadding">8.0dp</item>
         <item name="android:textAllCaps">true</item>
         <item name="android:fontFamily">sans-serif-light</item>
-        <item name="android:stateListAnimator">@null</item>
+        <item name="android:stateListAnimator">@animator/ios_press_scale</item>
     </style>
     <style name="bt_tag">
         <item name="android:textSize">12.0sp</item>
@@ -1593,6 +1603,7 @@
         <item name="android:layout_marginLeft">4.0dp</item>
         <item name="android:layout_marginBottom">4.0dp</item>
         <item name="android:textAllCaps">true</item>
+        <item name="android:stateListAnimator">@animator/ios_press_scale</item>
     </style>
     <style name="bt_toolbar">
         <item name="android:background">@drawable/bt_toolbar</item>
@@ -1604,6 +1615,7 @@
         <item name="android:layout_marginBottom">8.0dp</item>
         <item name="android:scaleType">centerInside</item>
         <item name="android:adjustViewBounds">true</item>
+        <item name="android:stateListAnimator">@animator/ios_press_scale</item>
     </style>
     <style name="header_zone" parent="@style/match_wrap">
         <item name="android:textSize">@dimen/txt_size_caption</item>
@@ -1618,7 +1630,7 @@
         <item name="cornerSize">50.0%</item>
     </style>
     <style name="image_rounded">
-        <item name="cornerSize">10.000002%</item>
+        <item name="cornerSize">14.0%</item>
     </style>
     <style name="label">
         <item name="android:textSize">@dimen/txt_size_small</item>
@@ -1779,7 +1791,7 @@
     <style name="zone" parent="@style/match_wrap">
         <item name="android:orientation">vertical</item>
         <item name="android:background">@drawable/bg_zone</item>
-        <item name="android:padding">8.0dp</item>
-        <item name="android:layout_marginBottom">8.0dp</item>
+        <item name="android:padding">12.0dp</item>
+        <item name="android:layout_marginBottom">10.0dp</item>
     </style>
 </resources>

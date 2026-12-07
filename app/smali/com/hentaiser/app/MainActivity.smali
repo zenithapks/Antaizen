@@ -304,7 +304,7 @@
     .line 10
     .line 11
     .line 12
-    const-string p1, "Hentaiser"
+    const-string p1, "Antaizen"
 
     .line 13
     .line 14
